@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+backend/public/
+
+# Database
+data/
+*.db
+*.db-journal
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Environment & Credentials
+.env
+.env.local
+.env.production
+*.env
+!*.env.example
+
+# Credentials
+**/credentials/
+**/*credentials*
+**/*secret*
+**/*token*
+**/*apikey*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backups
+backups/
+
+# Temporary
+tmp/
+*.tmp

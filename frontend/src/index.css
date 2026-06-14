@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+
+  --color-surface-0: #09090b;
+  --color-surface-50: #18181b;
+  --color-surface-100: #1f1f23;
+  --color-surface-200: #27272a;
+  --color-surface-300: #3f3f46;
+  --color-surface-400: #52525b;
+  --color-surface-500: #71717a;
+}
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3f3f46 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #3f3f46;
+  border-radius: 3px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Transition utilities */
+.sidebar-transition {
+  transition: width 0.2s ease, transform 0.2s ease;
+}
+
+/* Custom focus styles */
+*:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Markdown content styling */
+.markdown-content h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+.markdown-content h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; }
+.markdown-content h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: 0.25rem; }
+.markdown-content p { margin-bottom: 0.75rem; }
+.markdown-content ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 0.75rem; }
+.markdown-content ol { list-style: decimal; padding-left: 1.5rem; margin-bottom: 0.75rem; }
+.markdown-content code { background: #27272a; padding: 0.125rem 0.375rem; border-radius: 0.25rem; font-size: 0.875rem; }
+.markdown-content pre { background: #18181b; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; margin-bottom: 0.75rem; }
+.markdown-content pre code { background: transparent; padding: 0; }
+.markdown-content a { color: #60a5fa; text-decoration: underline; }
+.markdown-content blockquote { border-left: 3px solid #3f3f46; padding-left: 1rem; margin-left: 0; margin-bottom: 0.75rem; color: #a1a1aa; }
+
+/* Email HTML content */
+.email-html-content { line-height: 1.6; }
+.email-html-content img { max-width: 100%; height: auto; border-radius: 0.5rem; }
+.email-html-content a { color: #60a5fa; }
+.email-html-content table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+.email-html-content td, .email-html-content th { padding: 0.5rem; border: 1px solid #3f3f46; }
